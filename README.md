@@ -96,14 +96,17 @@
 ### 🌐 Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,javascript,react,vite" />
+<img src="https://skillicons.dev/icons?i=html,css,javascript,react,vite,tailwind" />
 </p>
 
 ### ⚙️ Tools & Platforms
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,aws" />
 </p>
+Databases & ORMs
+<br>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 
 </div>
 
